@@ -1,12 +1,12 @@
-<h1 id="header">The TNT Update <a href="https://modrinth.com/project/the-tnt-update"><img src="images/thetntupdatelogov2.jpg" style="height: 3%; width: 3%;"></a></h1>
+<h1 id="header">The TNT Update <a href="https://modrinth.com/project/the-tnt-update"><img src="images/logo.png" style="height: 3%; width: 3%;"></a></h1>
 
 <strong>A Minecraft mod built for 1.21.8 that adds many cool new types of TNT.</strong>
 
 > [!NOTE]
-> This mod was built using MCreator for NeoForge. It uses Java 
+> This mod was built using MCreator for NeoForge.
 
 > [!TIP]
-> Check the Modrinth Page for all custom crafting recipes
+> Check the Modrinth Page for all custom crafting recipes.
 
 > [!IMPORTANT]
 > This mod is only supported on Java 1.21.8. Using it on other versions does not guarantee stability or functionality.
@@ -207,13 +207,13 @@
 <h2 id="media">Media <a href="https://modrinth.com/mod/the-tnt-update/gallery"><img src="images/media_icon.jpg" style="width: 3%; height: 3%;"></a></h2>
 <figure>
     <img src="images/nuclear_tnt_image.png">
-    <figcaption>The aftermath of the <strong>Nuclear TNT</strong>, which creates a massive explosion and creates fire even outside the blast radius</figcaption>
+    <figcaption>The aftermath of the <strong>Nuclear TNT</strong>, which creates a massive explosion and creates fire even outside the blast radius.</figcaption>
 </figure>
 <br>
 <br>
 <figure>
     <img src="images/worldeater_tnt_image.png">
-    <figcaption>The blast of the <strong>World Eater TNT</strong>, which creates a terrifying explosion</figcaption>
+    <figcaption>The blast of the <strong>World Eater TNT</strong>, which will slowly eat your whole world.</figcaption>
 </figure>
 
 
